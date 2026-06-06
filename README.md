@@ -1,0 +1,4 @@
+"The model identifies three primary churn drivers: high total charges, fiber optic internet service, and month-to-month contracts. Conversely, the strongest retention factor by far is tenure — the longer a customer stays, the less likely they are to leave. This suggests the critical window for intervention is the first few months of a customer's lifecycle, before loyalty is established."
+![graphs.png](src/graphs.png)
+"The baseline model achieved 79% accuracy but only caught 52% of churners. By applying class weight balancing to address the imbalanced dataset, recall improved to 79% — catching 103 additional at-risk customers — at the cost of a modest accuracy drop to 73%. This tradeoff was a deliberate business decision prioritizing customer retention over raw accuracy."
+![output.png](src/output.png)
